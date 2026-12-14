@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Playlist Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎵 Music Playlist Manager</h1>
+    <p>Create and manage your favourite songs!</p>
+</header>
+
+<main>
+    <section class="form-section">
+        <h2>Add New Song</h2>
+
+        <input type="text" id="songName" placeholder="Enter Song Name">
+
+        <input type="text" id="artist" placeholder="Enter Artist Name">
+
+        <select id="genre">
+            <option value="">Select Genre</option>
+            <option>Pop</option>
+            <option>Rock</option>
+            <option>Classical</option>
+            <option>Hip-Hop</option>
+            <option>Melody</option>
+            <option>Other</option>
+        </select>
+
+        <button onclick="addSong()">Add Song</button>
+    </section>
+
+    <section class="playlist-section">
+        <h2>My Playlist 🎧</h2>
+
+        <input type="text" id="search"
+               placeholder="Search songs..."
+               oninput="displaySongs()">
+
+        <div id="songList"></div>
+
+        <h3 id="totalSongs">Total Songs: 0</h3>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Music Playlist Manager | Team Neural Five</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
