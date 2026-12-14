@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f1f7;
+    color: #222;
+}
+
+header {
+    background: #39245f;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 15px;
+}
+
+.form-section, .playlist-section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+h2 {
+    color: #39245f;
+    margin-bottom: 18px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    background: #6c43a0;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #39245f;
+}
+
+.song-card {
+    background: #f5f0ff;
+    border: 1px solid #ded1f5;
+    padding: 15px;
+    margin-top: 12px;
+    border-radius: 8px;
+}
+
+.song-card h3 {
+    color: #39245f;
+    margin-bottom: 8px;
+}
+
+.song-card p {
+    margin: 5px 0;
+}
+
+.delete-btn {
+    background: #d93636;
+    margin-top: 10px;
+}
+
+#totalSongs {
+    margin-top: 20px;
+    color: #39245f;
+}
+
+footer {
+    background: #39245f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 15px auto;
+    }
+}
